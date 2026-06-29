@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "NSAC"
+version = "1.0.0"
+description = "Simulation Toolbox for a compressible Navier-Stokes-Allen-Cahn system"
+authors = [{ name = "Lukas Ostrowski", email = "Lukas.Ostrowski@mathematik.uni-stuttgart.de" }]
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+dependencies = [
+    "termcolor",
+    "pandas==0.24.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["NSAC*", "utils*"]
